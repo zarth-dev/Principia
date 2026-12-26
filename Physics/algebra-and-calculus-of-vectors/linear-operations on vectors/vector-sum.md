@@ -9,7 +9,7 @@ Let $\vec{a}$ and $\vec{b}$ be any two vector.\
 &emsp;&emsp;&emsp;&emsp; Suppose,\
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; $\overrightarrow{OA}$ represents $\vec{a}$ and $\overrightarrow{OB}$ represents $\vec{b}$.
 
-![Vector Sum](SVG\vector-sum.png)
+![Vector Sum](SVG/vector-sum.png)
 
 &emsp;&emsp;&emsp;Then,\
 &emsp;&emsp;&emsp;&emsp;&emsp;The sum of $\vec{a}$ and $\vec{b}$, represented as $\mathbf{a}+\mathbf{b}$  ( or $\vec{a} + \vec{b}$ ) is line segment $\overrightarrow{AB}$.
